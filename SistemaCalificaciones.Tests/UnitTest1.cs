@@ -44,5 +44,23 @@ namespace SistemaCalificaciones.Tests
 
             Assert.True(resultado);
         }
+        [Fact]
+        public void ValidarCalificaciones_NotasInvalidas_RetornaFalse()
+        {
+            var estudiante = new Estudiante
+            {
+                Matricula = "003",
+                Nombre = "Maria Lopez",
+                Nota1 = 110,
+                Nota2 = 90,
+                Nota3 = 95
+            };
+
+            var gestor = new GestorCalificaciones();
+
+            bool resultado = gestor.ValidarCalificaciones(estudiante);
+
+            Assert.False(resultado);
+        }
     }
 }
