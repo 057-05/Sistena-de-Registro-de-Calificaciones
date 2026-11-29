@@ -1,4 +1,5 @@
 ﻿using System.Linq;
+using System.Security.Cryptography.X509Certificates;
 using Sistena_de_Registro_de_Calificaciones.models;
 
 
@@ -33,6 +34,23 @@ namespace Sistena_de_Registro_de_Calificaciones.Services
     };
 
             return notas.All(nota => nota >= 0 && nota <= 100);
+
+         }
+
+        //Obtiene la nota máxima del estudiante
+        public double ObtenerNotaMaxima(Estudiante estudiante)
+            {
+                double[] notas =
+                {
+                    estudiante.Periodo1,
+                    estudiante.Periodo2,
+                    estudiante.Periodo3,
+                    estudiante.Periodo4
+
+                };
+                return notas.Max();
+
+            }
         }
     }
 }
