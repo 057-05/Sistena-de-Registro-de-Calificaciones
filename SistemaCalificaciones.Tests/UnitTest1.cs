@@ -12,11 +12,12 @@ namespace SistemaCalificaciones.Tests
         {
             var estudiante = new Estudiante
             {
-                Matricula = "001",
+                Codigo = "001",
                 Nombre = "Juan Perez",
-                Nota1 = 85,
-                Nota2 = 90,
-                Nota3 = 95
+                Periodo1 = 85,
+                Periodo2 = 90,
+                Periodo3 = 95,
+                Periodo4 = 80
             };
 
             var gestor = new GestorCalificaciones();
@@ -31,11 +32,12 @@ namespace SistemaCalificaciones.Tests
         {
             var estudiante = new Estudiante
             {
-                Matricula = "003",
+                Codigo = "003",
                 Nombre = "Maria Lopez",
-                Nota1 = 110,
-                Nota2 = 90,
-                Nota3 = 95
+                Periodo1 = 110,
+                Periodo2 = 90,
+                Periodo3 = 95,
+                Periodo4 = 85
             };
 
             var gestor = new GestorCalificaciones();

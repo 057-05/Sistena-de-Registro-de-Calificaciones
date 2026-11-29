@@ -9,9 +9,10 @@ namespace Sistena_de_Registro_de_Calificaciones.Services
         // Calcula el promedio de las tres calificaciones
         public double CalcularPromedio(Estudiante estudiante)
         {
-            return (estudiante.Nota1 +
-                    estudiante.Nota2 +
-                    estudiante.Nota3) / 3;
+            return (estudiante.Periodo1 +
+                    estudiante.Periodo2 +
+                    estudiante.Periodo3 +
+                    estudiante.Periodo4) / 4;
         }
 
         // Determina si el estudiante aprobó o reprobó
@@ -25,9 +26,10 @@ namespace Sistena_de_Registro_de_Calificaciones.Services
         {
             double[] notas =
             {
-        estudiante.Nota1,
-        estudiante.Nota2,
-        estudiante.Nota3
+        estudiante.Periodo1,
+        estudiante.Periodo2,
+        estudiante.Periodo3,
+        estudiante.Periodo4
     };
 
             return notas.All(nota => nota >= 0 && nota <= 100);
